@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)),
+    url("https://images.unsplash.com/photo-1501973801540-537f08ccae7b")
+    no-repeat center/cover;
+  color: white;
+}
+
+/* TITLE */
+.title {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* SEARCH */
+.search {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.search input {
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  width: 250px;
+}
+
+.search button {
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+  background: orange;
+  color: white;
+  cursor: pointer;
+}
+
+/* DEMO */
+.demo {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.demo span {
+  color: orange;
+  cursor: pointer;
+}
+
+/* GRID */
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* CARD */
+.card {
+  padding: 20px;
+  border-radius: 20px;
+  backdrop-filter: blur(20px);
+  background: rgba(255,255,255,0.1);
+}
+
+/* DETAILS */
+.details {
+  margin-top: 10px;
+}
+
+/* WEEK */
+.week {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.day-card {
+  background: rgba(255,255,255,0.1);
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  width: 80px;
+  backdrop-filter: blur(10px);
+}
+
+/* MAP */
+.map {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.map-text {
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
